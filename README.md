@@ -51,14 +51,14 @@ With the virtual environment active, go into the folder of the day you want and 
 **Windows (PowerShell)**
 
 ```
-cd "2026\Day 3"
+cd "2026\Day03"
 python main.py
 ```
 
 **macOS and Linux**
 
 ```
-cd "2026/Day 3"
+cd "2026/Day03"
 python main.py
 ```
 
