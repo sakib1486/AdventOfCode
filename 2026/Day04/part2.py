@@ -1,3 +1,7 @@
+from shared import num_of_ins
+
 def part2(lines):
-    # TODO: solve part 2
-    return None
+    barcode = ''.join(lines)
+    total_fewest = 0 + num_of_ins(barcode)
+
+    return total_fewest
