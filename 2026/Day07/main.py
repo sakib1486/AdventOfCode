@@ -9,29 +9,11 @@ def main():
     with open(input_path) as fp:
         lines = fp.readlines()
 
-    coords = {}
-    rules = {}
-    for line in lines:
-        words = line.strip().split()
-        name = words[0]
-
-        if words[2] == "at":
-            x, y = words[3].split(',')
-            coords[name] = (int(x), int(y))
-
-        elif words[2] == "between":
-            rules[name] = ("between", words[3], words[5])
-
-        else:
-            dx, dy = words[2].split(',')
-            rules[name] = ("offset", int(dx), int(dy), words[4])
-
-    # Results
-    result1 = part1(coords, rules)
+    result1 = part1(lines)
     print(f"{int(result1[0])},{int(result1[1])}")
-    
+
     result2 = part2(lines)
-    print(result2)
+    print(f"{int(result2[0])},{int(result2[1])}")
 
 
 if __name__ == "__main__":
