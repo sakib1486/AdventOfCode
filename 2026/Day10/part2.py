@@ -17,7 +17,6 @@ The answer is the product of the regions' results.
 from shared import directions
 import heapq
 
-
 # Solo distance from every open tile to the shelter of its own walled area.
 # One BFS that starts from all shelters at once: every area has exactly one
 # shelter, so each tile gets the distance to its own shelter.
